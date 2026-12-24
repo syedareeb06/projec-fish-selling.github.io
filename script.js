@@ -1,17 +1,18 @@
-window.addEventListener("load", () => {
-  const loader = document.querySelector(".loader");
-  loader.style.display = "none";
-});
-document.addEventListener('DOMContentLoaded', (event) => {
-    // Show the loading screen for 2 seconds
-    setTimeout(() => {
-        // Hide the loading screen
-        document.getElementById('loading-screen').style.display = 'none';
-        
-        // Show the main content
-        document.getElementById('main-content').classList.remove('hidden');
-        
-        // Start the typewriter effect (if applicable)
-        type(); 
-    }, 2000); // Duration set to 2 seconds
+document.addEventListener("DOMContentLoaded", () => {
+  const loadingScreen = document.getElementById("loading-screen");
+  if (!loadingScreen) return;
+
+  let hidden = false;
+  const hideLoader = () => {
+    if (hidden) return;
+    hidden = true;
+    loadingScreen.classList.add("is-hidden");
+    loadingScreen.setAttribute("aria-hidden", "true");
+    window.setTimeout(() => {
+      loadingScreen.style.display = "none";
+    }, 450);
+  };
+
+  window.setTimeout(hideLoader, 800);
+  window.addEventListener("load", hideLoader, { once: true });
 });

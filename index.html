@@ -3,181 +3,174 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SAA Home Breed Pets and Fishes - Aquarium fishes, live plants, fish food, filters, and accessories with fast delivery across Tamil Nadu.">
   <title>SAA Aquatic World</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
 
   <!-- External Styles -->
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-
-  <!-- Inline Loader Animation -->
-  <style>
-    #outline {
-      stroke-dasharray: 2.42777px, 242.77666px;
-      stroke-dashoffset: 0;
-      animation: anim 1.6s linear infinite;
-    }
-    @keyframes anim {
-      12.5% { stroke-dasharray: 33.98873px, 242.77666px; stroke-dashoffset: -26.70543px; }
-      43.75% { stroke-dasharray: 84.97183px, 242.77666px; stroke-dashoffset: -84.97183px; }
-      100% { stroke-dasharray: 2.42777px, 242.77666px; stroke-dashoffset: -240.34889px; }
-    }
-  </style>
 </head>
-<body>
+<body id="top">
 
 <!-- Loading Screen -->
-<div id="loading-screen" class="fixed inset-0 flex items-center justify-center bg-white z-50">
-  <div>
-    <svg style="left: 50%; top: 50%; position: absolute; transform: translate(-50%, -50%);" preserveAspectRatio="xMidYMid meet" viewBox="0 0 187.3 93.7" height="300px" width="400px">
-      <path id="outline" d="M93.9,46.4c9.3,9.5,13.8,17.9,23.5,17.9s17.5-7.8,17.5-17.5s-7.8-17.6-17.5-17.5c-9.7,0.1-13.3,7.2-22.1,17.1 c-8.9,8.8-15.7,17.9-25.4,17.9s-17.5-7.8-17.5-17.5s7.8-17.5,17.5-17.5S86.2,38.6,93.9,46.4z" stroke="#4E4FEB" stroke-width="4" fill="none"/>
-      <path id="outline-bg" d="M93.9,46.4c9.3,9.5,13.8,17.9,23.5,17.9s17.5-7.8,17.5-17.5s-7.8-17.6-17.5-17.5c-9.7,0.1-13.3,7.2-22.1,17.1 c-8.9,8.8-15.7,17.9-25.4,17.9s-17.5-7.8-17.5-17.5s7.8-17.5,17.5-17.5S86.2,38.6,93.9,46.4z" stroke="#4E4FEB" stroke-width="4" fill="none" opacity="0.05"/>
+<div id="loading-screen" role="status" aria-live="polite" aria-label="Loading page">
+  <div class="loading-content">
+    <svg class="loading-svg" preserveAspectRatio="xMidYMid meet" viewBox="0 0 187.3 93.7" aria-hidden="true">
+      <path id="outline" d="M93.9,46.4c9.3,9.5,13.8,17.9,23.5,17.9s17.5-7.8,17.5-17.5s-7.8-17.6-17.5-17.5c-9.7,0.1-13.3,7.2-22.1,17.1 c-8.9,8.8-15.7,17.9-25.4,17.9s-17.5-7.8-17.5-17.5s7.8-17.5,17.5-17.5S86.2,38.6,93.9,46.4z" stroke="#4E4FEB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" fill="none"/>
+      <path id="outline-bg" d="M93.9,46.4c9.3,9.5,13.8,17.9,23.5,17.9s17.5-7.8,17.5-17.5s-7.8-17.6-17.5-17.5c-9.7,0.1-13.3,7.2-22.1,17.1 c-8.9,8.8-15.7,17.9-25.4,17.9s-17.5-7.8-17.5-17.5s7.8-17.5,17.5-17.5S86.2,38.6,93.9,46.4z" stroke="#4E4FEB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" fill="none" opacity="0.1"/>
     </svg>
-    <p class="text-center mt-4" id="loading-text">Loading...</p>
+    <p id="loading-text">Loading...</p>
   </div>
 </div>
 
 <!-- Navigation -->
 <header>
-  <nav>
-    <div class="logo">
-      <img src="https://i.ibb.co/v4CNbGC/logo.png" alt="SAA Home Breed Pets and Fishes">
-    </div>
+  <nav aria-label="Primary navigation">
+    <a href="#top" class="logo">
+      <img src="images/logo.png" alt="SAA Home Breed Pets and Fishes">
+    </a>
     <ul class="nav-links">
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Catalog</a></li>
-      <li><a href="#">Bag</a></li>
-      <li><a href="#">Account</a></li>
+      <li><a href="#top">Home</a></li>
+      <li><a href="#video-section">Collection</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 </header>
 
-<!-- Hero Section -->
-<section class="hero">
-  <div class="hero-content">
-    <h1>Welcome to SAA Home Breed Pets and Fishes</h1>
-    <p>Find the best aquarium fishes, medicine, filters, and more!</p>
-    <a href="#" class="btn">Shop Now</a>
-  </div>
-  <div class="hero-image">
-    <img src="https://i.ibb.co/n1QScMd/Getty-Images-154933437-56a330a15f9b58b7d0d0e1f3.webp" alt="Aquarium Fishes">
-  </div>
-</section>
+<main>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to SAA Home Breed Pets and Fishes</h1>
+      <p>Find the best aquarium fishes, medicine, filters, and more!</p>
+      <a href="#services" class="btn">Shop Now</a>
+    </div>
+    <div class="hero-image">
+      <img src="images/hero-fishes.webp" alt="Colorful aquarium guppies swimming among green aquatic plants">
+    </div>
+  </section>
 
-<!-- Video Section -->
-<section id="video-section">
-  <h2>Watch Our Fish Collection</h2>
-  <div class="video-container">
-    <iframe src="https://www.youtube.com/embed/vcFybcBrE8o" frameborder="0" allowfullscreen></iframe>
-  </div>
-</section>
-
-<!-- Image Banner -->
-<section id="image-banner">
-  <img src="down image.png" alt="Fish Collection Banner">
-  <div class="banner-text">
-    <h2>Discover Our Exclusive Fish Range</h2>
-    <a href="#explore" class="cta-button">Explore More</a>
-  </div>
-</section>
-
-<!-- Services Section -->
-<section id="services" class="services-section">
-  <div class="container">
-    <h2>Our Services</h2>
-    <div class="services">
-      <div class="service">
-        <img src="https://img.icons8.com/material-outlined/24/000000/fast-delivery.png" />
-        <h3>Fast Delivery</h3>
-        <p>Quick delivery of all aquarium needs to your doorstep.</p>
-      </div>
-      <div class="service">
-        <img src="https://img.icons8.com/material-outlined/24/000000/pet-food.png" />
-        <h3>Quality Food</h3>
-        <p>High-quality fish food for the best nutrition.</p>
-      </div>
-      <div class="service">
-        <img src="https://img.icons8.com/material-outlined/24/000000/aquarium.png" />
-        <h3>Aquarium Setup</h3>
-        <p>Expert setup guidance for a beautiful home aquarium.</p>
-      </div>
-      <div class="service">
-        <img src="https://img.icons8.com/material-outlined/24/000000/grooming.png" />
-        <h3>Grooming Services</h3>
-        <p>Professional grooming to keep your aquatic friends healthy.</p>
+  <!-- Video Section -->
+  <section id="video-section">
+    <div class="container">
+      <h2>Watch Our Fish Collection</h2>
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/vcFybcBrE8o"
+          title="SAA Aquatic World Fish Collection Video"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- Testimonials -->
-<section id="testimonial" class="testimonial-section">
-  <div class="container">
-    <h2>Customer Testimonials</h2>
-    <div class="testimonial">
-      <div class="testimonial-image">
-        <img src="https://imgs.search.brave.com/TJ57yw5KWnQ4ux2s2dKSOLBuU3hY4Ijwf9R8WJ7bm1U/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9keW5h/bWljLmJyYW5kY3Jv/d2QuY29tL2Fzc2V0/L2xvZ28vOTcwYmQ0/NDItMWRkMC00ZTE1/LWJlM2UtYjBlZGYy/YTdkZjIyL2xvZ28t/c2VhcmNoLWdyaWQt/MXg_bG9nb1RlbXBs/YXRlVmVyc2lvbj0x/JnY9NjM4NDA1NjA2/Njk5OTMwMDAw.jpeg" alt="Customer">
-      </div>
-      <div class="testimonial-text">
-        <h3>"Amazing Service!"</h3>
-        <p>“SAA Home Breed Pets gave me the best aquarium setup. Highly recommend!”</p>
-        <p>- SAA</p>
+  <!-- Image Banner -->
+  <section id="image-banner">
+    <img src="images/fish-banner.jpg" alt="Freshwater planted aquarium filled with tropical fish">
+    <div class="banner-text">
+      <h2>Discover Our Exclusive Fish Range</h2>
+      <a href="#services" class="cta-button">Explore More</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services-section">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="services">
+        <div class="service">
+          <i class="fas fa-shipping-fast service-icon" aria-hidden="true"></i>
+          <h3>Fast Delivery</h3>
+          <p>Quick delivery of all aquarium needs to your doorstep.</p>
+        </div>
+        <div class="service">
+          <i class="fas fa-fish service-icon" aria-hidden="true"></i>
+          <h3>Quality Food</h3>
+          <p>High-quality fish food for the best nutrition.</p>
+        </div>
+        <div class="service">
+          <i class="fas fa-water service-icon" aria-hidden="true"></i>
+          <h3>Aquarium Setup</h3>
+          <p>Expert setup guidance for a beautiful home aquarium.</p>
+        </div>
+        <div class="service">
+          <i class="fas fa-hand-holding-heart service-icon" aria-hidden="true"></i>
+          <h3>Grooming Services</h3>
+          <p>Professional grooming to keep your aquatic friends healthy.</p>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- Contact -->
-<section class="contact-section">
-  <div class="contact-form">
-    <h2>Contact Us</h2>
-    <form class="vertical-form" action="https://submit-form.com/St98Poetu">
-      <label for="first-name">First Name</label>
-      <input id="first-name" name="first-name" type="text" required />
-      <label for="last-name">Last Name</label>
-      <input id="last-name" name="last-name" type="text" required />
-      <label for="message">Message</label>
-      <textarea id="message" name="message" required></textarea>
-      <button type="submit">Submit</button>
-    </form>
-  </div>
-  <div class="contact-image">
-    <img src="https://imgs.search.brave.com/mj4jEwcFYj8rIP3q2uTnDKgaUj8j1JiJlY_qzxvyzDg/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtcGxhdGZvcm0u/OTlzdGF0aWMuY29t/Ly9KR2FNWGs2dWRZ/QWRQQWNtX1lQYWdW/OGhINkU9LzB4MDo5/NjB4OTYwL2ZpdC1p/bi81OTB4NTkwLzk5/ZGVzaWducy1jb250/ZXN0cy1hdHRhY2ht/ZW50cy85Mi85Mjgz/MS9hdHRhY2htZW50/XzkyODMxOTU2.jpeg" alt="Contact">
-  </div>
-</section>
+  <!-- Testimonials -->
+  <section id="testimonial" class="testimonial-section">
+    <div class="container">
+      <h2>Customer Testimonials</h2>
+      <div class="testimonial">
+        <div class="testimonial-image">
+          <img src="images/logo.png" alt="SAA Aquatic World badge">
+        </div>
+        <div class="testimonial-text">
+          <h3>&ldquo;Amazing Service!&rdquo;</h3>
+          <p>&ldquo;SAA Home Breed Pets gave me the best aquarium setup. Highly recommend!&rdquo;</p>
+          <p class="testimonial-author">&ndash; SAA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="container contact-grid">
+      <div class="contact-form">
+        <h2>Contact Us</h2>
+        <form class="vertical-form" action="https://submit-form.com/St98Poetu" method="POST">
+          <label for="first-name">First Name</label>
+          <input id="first-name" name="first-name" type="text" autocomplete="given-name" required>
+          <label for="last-name">Last Name</label>
+          <input id="last-name" name="last-name" type="text" autocomplete="family-name" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+      <div class="contact-image">
+        <img src="images/logo.png" alt="SAA Home Breed Pets and Fishes logo">
+        <p class="contact-caption">Fast &amp; safe TN-wide delivery for live fish, aqua plants, and accessories.</p>
+      </div>
+    </div>
+  </section>
+</main>
 
 <!-- Footer -->
 <footer>
-  <div class="footer-content">
+  <div class="container footer-content">
     <div class="footer-icons">
-      <div><i class="fas fa-truck"></i> Free Delivery (above ₹5000)</div>
-      <div><i class="fas fa-shield-alt"></i> Buyer Protection</div>
-      <div><i class="fas fa-headset"></i> Customer Support</div>
+      <div><i class="fas fa-truck" aria-hidden="true"></i> Free Delivery (above &#8377;5000)</div>
+      <div><i class="fas fa-shield-alt" aria-hidden="true"></i> Buyer Protection</div>
+      <div><i class="fas fa-headset" aria-hidden="true"></i> Customer Support</div>
     </div>
     <div class="footer-info">
       <h2>SAA HOME BREED PETS</h2>
-      <p>FAST AND SAFE DELIVERY/ LIVE FISH / AQUA PLANTS / ACCESSORIES / TN-WIDE</p>
+      <p>FAST AND SAFE DELIVERY / LIVE FISH / AQUA PLANTS / ACCESSORIES / TN-WIDE</p>
       <p>PDA College of Engineering</p>
       <p>GSTIN: UDYAM-TN-12-002</p>
     </div>
     <div class="footer-links">
-      <a href="#">Terms and Conditions</a>
-      <a href="#">Privacy Policies</a>
-      <a href="#">Refund Policies</a>
-      <a href="#">Sitemap</a>
-      <a href="#">Contact Us</a>
-      <a href="#">About Us</a>
+      <a href="#top">Home</a>
+      <a href="#video-section">Collection</a>
+      <a href="#services">Services</a>
+      <a href="#testimonial">Testimonials</a>
+      <a href="#contact">Contact Us</a>
     </div>
   </div>
 </footer>
 
 <!-- JavaScript -->
-<script>
-  document.addEventListener('DOMContentLoaded', () => {
-    setTimeout(() => {
-      document.getElementById('loading-screen').style.display = 'none';
-    }, 2000);
-  });
-</script>
+<script src="script.js" defer></script>
 
 </body>
 </html>
